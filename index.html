@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- وسوم تحسين محركات البحث (SEO) الأساسية -->
-    <title>Omar Gaming | تحميل ألعاب الأندرويد بروابط مباشرة - WATCH DOGS Android</title>
-    <meta name="description" content="موقع Omar Gaming الرسمي (Omar Gaming Maroc Pro) لتحميل ألعاب الأندرويد بروابط مباشرة ومجانية مثل WATCH DOGS Android مع روابط قنوات يوتيوب وتيليجرام وإنستغرام.">
-    <meta name="keywords" content="Omar Gaming, Omar Gaming Maroc Pro, omargames-mobile, تحميل العاب اندرويد, WATCH DOGS Android, تحميل العاب برابط مباشر, العاب مجانية, تحميل APK">
+    <title>Omar Gaming | منصة تحميل الألعاب الاحترافية وفحص توافق الهاتف</title>
+    <meta name="description" content="موقع Omar Gaming الرسمي (Omar Gaming Maroc Pro) لتحميل ألعاب الأندرويد بروابط مباشرة مثل WATCH DOGS Android مع فحص توافق الهاتف ومعالجات Snapdragon وتقييمات اللاعبين.">
+    <meta name="keywords" content="Omar Gaming, Omar Gaming Maroc Pro, omargames-mobile, تحميل العاب اندرويد, WATCH DOGS Android, فحص توافق الالعاب, Snapdragon, تحميل APK">
     <meta name="author" content="Omar Gaming">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://gamingomar-hub.github.io/omargames-mobile/">
 
-    <!-- وسوم المشاركة الاجتماعية (Open Graph) لتحسين ظهور الرابط في جوجل ومنصات التواصل -->
+    <!-- وسوم المشاركة الاجتماعية (Open Graph) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Omar Gaming">
     <meta property="og:locale" content="ar_AR">
-    <meta property="og:title" content="Omar Gaming | تحميل ألعاب الأندرويد بروابط مباشرة - WATCH DOGS Android">
-    <meta property="og:description" content="موقع Omar Gaming الرسمي لتحميل ألعاب الأندرويد بروابط مباشرة ومجانية مثل WATCH DOGS Android.">
+    <meta property="og:title" content="Omar Gaming | منصة تحميل الألعاب الاحترافية وفحص توافق الهاتف">
+    <meta property="og:description" content="حمّل أحدث ألعاب الأندرويد بروابط مباشرة وتحقق من توافق اللعبة مع معالج هاتفك (Snapdragon / MediaTek) والرام.">
     <meta property="og:url" content="https://gamingomar-hub.github.io/omargames-mobile/">
     <meta property="og:image" content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj2BSAyWCzLGnMhi010gGxBvhGlR2EoAMXWrsOzLMOGLPs2ZPM1bJoyek-&s=10">
 
-    <!-- بيانات منظمة (Schema.org) لتعريف اسم الموقع لمحرك بحث Google -->
+    <!-- بيانات منظمة (Schema.org) لتعريف الموقع لمحرك بحث Google -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,11 +32,12 @@
     }
     </script>
 
-    <!-- استدعاء خط Cairo العربي العصري -->
+    <!-- خطوط جيمينغ عصرية: Cairo للعربية و Rajdhani + Orbitron للإنجليزية والأرقام -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- استدعاء مكتبة Tailwind CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- مكتبة Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -44,173 +45,499 @@
                 extend: {
                     fontFamily: {
                         sans: ['Cairo', 'sans-serif'],
+                        gaming: ['Orbitron', 'Rajdhani', 'Cairo', 'sans-serif'],
                     }
                 }
             }
         }
     </script>
+
+    <style>
+        :root {
+            --accent-primary: #00f0ff;
+            --accent-secondary: #7000ff;
+            --accent-glow: rgba(0, 240, 255, 0.28);
+            --card-border: rgba(0, 240, 255, 0.22);
+        }
+
+        [data-theme="crimson"] {
+            --accent-primary: #ff2a5f;
+            --accent-secondary: #ff8a00;
+            --accent-glow: rgba(255, 42, 95, 0.28);
+            --card-border: rgba(255, 42, 95, 0.25);
+        }
+
+        [data-theme="emerald"] {
+            --accent-primary: #00ff9d;
+            --accent-secondary: #00b8ff;
+            --accent-glow: rgba(0, 255, 157, 0.25);
+            --card-border: rgba(0, 255, 157, 0.25);
+        }
+
+        [data-theme="royal"] {
+            --accent-primary: #c084fc;
+            --accent-secondary: #38bdf8;
+            --accent-glow: rgba(192, 132, 252, 0.28);
+            --card-border: rgba(192, 132, 252, 0.25);
+        }
+
+        body {
+            background-color: #03050a;
+            background-image:
+                radial-gradient(circle at 15% 15%, var(--accent-glow), transparent 36%),
+                radial-gradient(circle at 85% 30%, rgba(112, 0, 255, 0.14), transparent 40%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+        }
+
+        /* قصّات هندسية مستوحاة من منصات الألعاب AAA */
+        .hud-chamfer {
+            clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+        }
+
+        .hud-btn-cut {
+            clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+        }
+
+        /* بطاقة زجاجية مع توهج ديناميكي */
+        .aaa-card {
+            background: linear-gradient(160deg, rgba(13, 19, 36, 0.92) 0%, rgba(6, 9, 19, 0.97) 100%);
+            border: 1px solid var(--card-border);
+            box-shadow: 0 22px 50px -15px rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(18px);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .aaa-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--accent-primary);
+            box-shadow: 0 28px 60px -14px var(--accent-glow);
+        }
+
+        .accent-text {
+            color: var(--accent-primary);
+        }
+
+        .accent-bg {
+            background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+        }
+
+        .accent-border {
+            border-color: var(--card-border);
+        }
+
+        /* شريط تمرير مخصص */
+        ::-webkit-scrollbar {
+            width: 7px;
+            height: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #03050a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--accent-primary), var(--accent-secondary));
+            border-radius: 9999px;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+
+        @keyframes modalAppear {
+            0% { opacity: 0; transform: scale(0.93) translateY(16px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .animate-modal {
+            animation: modalAppear 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col selection:bg-cyan-500 selection:text-slate-950 overflow-x-hidden">
+<body id="rootBody" data-theme="cyan" class="text-slate-100 font-sans min-h-screen flex flex-col selection:bg-cyan-400 selection:text-slate-950 overflow-x-hidden">
 
-    <!-- خلفية جمالية بتأثير إضاءة نيون خفيفة -->
-    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div class="absolute -top-32 -right-32 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl"></div>
-        <div class="absolute top-1/3 -left-32 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl"></div>
-        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-emerald-500/10 rounded-full blur-3xl"></div>
-    </div>
-
-    <!-- الشريط العلوي (Header) -->
-    <header class="sticky top-0 z-40 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/80">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-            <!-- شعار الموقع -->
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/25 group-hover:scale-105 transition-transform">
-                    <!-- أيقونة ذراع تحكم ألعاب -->
-                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
+    <!-- =====================================================================
+         الشريط العلوي المتجاوب تلقائياً (HUD Top Navigation)
+         ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-[#03050a]/85 backdrop-blur-2xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            
+            <!-- الشعار والهوية البصرية -->
+            <a href="#top" class="flex items-center gap-3.5 group">
+                <div class="relative w-11 h-11 sm:w-12 sm:h-12 hud-btn-cut accent-bg p-[2px] shadow-lg transition-transform duration-300 group-hover:scale-105">
+                    <div class="w-full h-full bg-[#050814] hud-btn-cut flex items-center justify-center">
+                        <svg class="w-6 h-6 accent-text" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z" />
+                        </svg>
+                    </div>
                 </div>
                 <div>
-                    <span class="text-xl sm:text-2xl font-black tracking-wide bg-gradient-to-l from-white via-cyan-200 to-cyan-400 bg-clip-text text-transparent">
-                        OMAR GAMING
-                    </span>
-                    <span class="block text-xs text-slate-400 font-semibold -mt-1">روابط تحميل الألعاب المباشرة</span>
+                    <div class="flex items-center gap-2">
+                        <span class="font-gaming text-lg sm:text-2xl font-black tracking-wider text-white">
+                            OMAR <span class="accent-text">GAMING</span>
+                        </span>
+                        <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded text-[10px] font-gaming font-black uppercase bg-white/10 accent-text border border-white/15">
+                            NEXUS
+                        </span>
+                    </div>
+                    <p class="text-[11px] sm:text-xs text-slate-400 font-semibold -mt-0.5">بوابة تحميل الألعاب وفحص توافق الأجهزة</p>
                 </div>
             </a>
 
-            <!-- شارة تعريفية للموقع -->
-            <div class="hidden sm:flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/90 border border-slate-800 text-xs font-bold text-cyan-400">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>روابط مباشرة وآمنة 100%</span>
+            <!-- قائمة التنقل لسطح المكتب (تظهر تلقائياً على الشاشات الكبيرة) -->
+            <nav class="hidden lg:flex items-center gap-1 bg-white/[0.03] border border-white/10 rounded-2xl p-1.5">
+                <a href="#top" class="px-4 py-2 rounded-xl text-xs font-extrabold text-white bg-white/10 transition-colors">الرئيسية</a>
+                <a href="#gamesSection" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white hover:bg-white/5 transition-colors">مكتبة الألعاب</a>
+                <a href="#compatBanner" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white hover:bg-white/5 transition-colors">فحص هاتفي</a>
+                <a href="#reviewsSection" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white hover:bg-white/5 transition-colors">التقييمات والآراء</a>
+                <a href="#channelsSection" class="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 hover:text-white hover:bg-white/5 transition-colors">قنواتنا</a>
+            </nav>
+
+            <!-- أدوات التحكم السريعة (مبدل الثيم فقط - التجاوب أوتوماتيكي 100%) -->
+            <div class="flex items-center gap-2.5">
+                <button onclick="cycleTheme()" title="تغيير ستايل ألوان الواجهة"
+                        class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/15 text-xs font-extrabold text-white transition-all active:scale-95">
+                    <span class="w-2.5 h-2.5 rounded-full accent-bg shadow-sm"></span>
+                    <span id="themeNameLabel">Cyber Cyan</span>
+                </button>
             </div>
         </div>
     </header>
 
-    <!-- المحتوى الرئيسي -->
-    <main class="relative z-10 flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12">
+    <!-- =====================================================================
+         المحتوى الرئيسي (Main Content)
+         ===================================================================== -->
+    <main id="top" class="relative z-10 flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-12 sm:space-y-16 pb-28 lg:pb-16">
 
-        <!-- قسم الاشتراك في القنوات الرسمية -->
-        <section aria-label="قنوات التواصل الاجتماعي" class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-slate-800/80 border border-slate-800 p-6 sm:p-8 shadow-2xl">
-            <div class="text-center max-w-2xl mx-auto mb-7">
-                <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs sm:text-sm font-bold mb-3">
-                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
-                    تابعنا للحصول على أحدث الألعاب والتحديثات
-                </span>
-                <h1 class="text-2xl sm:text-4xl font-black text-white leading-tight">
-                    اشترك في قنواتنا الرسمية
-                </h1>
-                <p class="text-slate-400 text-sm sm:text-base mt-2">
-                    ادعمنا بالاشتراك في حساباتنا على تيليجرام وإنستغرام ويوتيوب ليصلك كل جديد فور نزوله
-                </p>
-            </div>
+        <!-- 1. واجهة البطل السينمائية (AAA Hero Spotlight) -->
+        <section class="relative aaa-card hud-chamfer p-6 sm:p-10 lg:p-12 overflow-hidden">
+            <!-- خطوط زينة خلفية -->
+            <div class="absolute top-0 left-0 w-72 h-72 rounded-full blur-3xl opacity-20 accent-bg pointer-events-none"></div>
+            <div class="absolute bottom-0 right-0 w-72 h-72 rounded-full blur-3xl opacity-15 bg-indigo-600 pointer-events-none"></div>
 
-            <!-- أزرار الاشتراك الثلاثة -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-                <!-- زر Telegram -->
-                <a href="https://t.me/omargamingzero" target="_blank" rel="noopener noreferrer"
-                   class="group relative flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/30 hover:border-sky-400 transition-all duration-300 shadow-lg hover:shadow-sky-500/20 hover:-translate-y-1">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-sky-500 flex items-center justify-center text-white shadow-lg shadow-sky-500/30 group-hover:scale-110 transition-transform">
-                            <!-- شعار Telegram -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <h2 class="text-lg font-extrabold text-white">Telegram</h2>
-                            <p class="text-xs sm:text-sm text-sky-300 font-semibold">اشترك في قناة التيليجرام</p>
-                        </div>
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                <!-- العمود النصي -->
+                <div class="lg:col-span-7 space-y-5 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/[0.05] border border-white/15 text-xs font-extrabold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span class="text-slate-200">روابط مباشرة بدون إعلانات مزعجة • فحص فوري للمعالج</span>
                     </div>
-                    <span class="px-3 py-1.5 rounded-xl bg-sky-500 text-white text-xs font-bold group-hover:bg-sky-400 transition-colors">
-                        اشتراك
-                    </span>
-                </a>
 
-                <!-- زر Instagram -->
-                <a href="https://www.instagram.com/omarx_gaming?cnvx=MTJrb3E3NG1jYjh4ZQ==" target="_blank" rel="noopener noreferrer"
-                   class="group relative flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-pink-500/10 hover:bg-pink-500/20 border border-pink-500/30 hover:border-pink-400 transition-all duration-300 shadow-lg hover:shadow-pink-500/20 hover:-translate-y-1">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 flex items-center justify-center text-white shadow-lg shadow-pink-500/30 group-hover:scale-110 transition-transform">
-                            <!-- شعار Instagram -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <h2 class="text-lg font-extrabold text-white">Instagram</h2>
-                            <p class="text-xs sm:text-sm text-pink-300 font-semibold">تابع حساب الإنستغرام</p>
-                        </div>
+                    <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-black text-white leading-[1.18]">
+                        ارتقِ بتجربة اللعب مع
+                        <span class="block mt-1 bg-gradient-to-l from-white via-cyan-200 to-cyan-400 bg-clip-text text-transparent">
+                            OMAR GAMING PRO
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        حمّل أقوى ألعاب الأندرويد بروابط مباشرة، واضغط على زر <span class="accent-text font-black">(+ / ⋮)</span> في أي لعبة لمعرفة هل تدعم معالج <span class="text-emerald-400 font-extrabold">Snapdragon</span> وفحص مواصفات هاتفك قبل التحميل!
+                    </p>
+
+                    <!-- أزرار الإجراءات الرئيسية -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#gamesSection"
+                           class="w-full sm:w-auto px-7 py-4 hud-btn-cut accent-bg text-slate-950 font-black text-sm sm:text-base shadow-xl transition-transform hover:scale-[1.02] active:scale-95 text-center">
+                            🎮 تصفح الألعاب الآن
+                        </a>
+                        <button onclick="openGameDetails('watch-dogs-android', 'compat')"
+                                class="w-full sm:w-auto px-6 py-4 hud-btn-cut bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-extrabold text-sm sm:text-base transition-all active:scale-95 flex items-center justify-center gap-2">
+                            <span>📱 فحص توافق هاتفي</span>
+                        </button>
                     </div>
-                    <span class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 text-white text-xs font-bold group-hover:opacity-90 transition-opacity">
-                        متابعة
-                    </span>
-                </a>
 
-                <!-- زر YouTube -->
-                <a href="https://youtube.com/@ogpro-p4t?si=GczG0fzAxK3fXdMG" target="_blank" rel="noopener noreferrer"
-                   class="group relative flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-red-500/10 hover:bg-red-500/20 border border-red-500/30 hover:border-red-400 transition-all duration-300 shadow-lg hover:shadow-red-500/20 hover:-translate-y-1">
-                    <div class="flex items-center gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-red-600 flex items-center justify-center text-white shadow-lg shadow-red-600/30 group-hover:scale-110 transition-transform">
-                            <!-- شعار YouTube -->
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                            </svg>
+                    <!-- شريط إحصائيات سريع -->
+                    <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg mx-auto lg:mx-0">
+                        <div class="p-3 rounded-2xl bg-black/40 border border-white/10 text-center">
+                            <div id="heroRatingStat" class="font-gaming text-lg sm:text-xl font-black text-amber-400">5.0 ★</div>
+                            <div class="text-[11px] text-slate-400 font-bold">تقييم اللاعبين</div>
                         </div>
-                        <div>
-                            <h2 class="text-lg font-extrabold text-white">YouTube</h2>
-                            <p class="text-xs sm:text-sm text-red-300 font-semibold">اشترك في قناة اليوتيوب</p>
+                        <div class="p-3 rounded-2xl bg-black/40 border border-white/10 text-center">
+                            <div class="font-gaming text-lg sm:text-xl font-black accent-text">100%</div>
+                            <div class="text-[11px] text-slate-400 font-bold">روابط مباشرة</div>
                         </div>
-                    </div>
-                    <span class="px-3 py-1.5 rounded-xl bg-red-600 text-white text-xs font-bold group-hover:bg-red-500 transition-colors">
-                        اشتراك
-                    </span>
-                </a>
-            </div>
-        </section>
-
-        <!-- شريط البحث وعنوان قسم الألعاب -->
-        <section aria-label="قائمة الألعاب المتاحة" class="space-y-6">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div class="flex items-center gap-3">
-                    <div class="w-2.5 h-8 rounded-full bg-gradient-to-b from-cyan-400 to-blue-600"></div>
-                    <div>
-                        <h2 class="text-2xl sm:text-3xl font-black text-white">الألعاب المتاحة للتحميل</h2>
-                        <p class="text-xs sm:text-sm text-slate-400">روابط مباشرة وسريعة مع صور الألعاب</p>
+                        <div class="p-3 rounded-2xl bg-black/40 border border-white/10 text-center">
+                            <div class="font-gaming text-lg sm:text-xl font-black text-emerald-400">CPU</div>
+                            <div class="text-[11px] text-slate-400 font-bold">فحص المعالج</div>
+                        </div>
                     </div>
                 </div>
 
-                <!-- حقل البحث عن لعبة -->
-                <div class="relative w-full sm:w-80">
-                    <input type="text" id="searchInput" oninput="filterGames()" placeholder="ابحث عن اسم اللعبة..."
-                           class="w-full pl-4 pr-11 py-3 rounded-2xl bg-slate-900/90 border border-slate-800 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 text-sm text-white placeholder-slate-500 outline-none transition-all">
-                    <svg class="w-5 h-5 text-slate-500 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <!-- بطاقة العرض المميزة (Featured Game Showcase Card) -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl bg-[#070b18] border border-white/15 p-4 sm:p-5 shadow-2xl animate-float">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-extrabold">
+                                🔥 اللعبة المميزة الآن
+                            </span>
+                            <button onclick="openGameDetails('watch-dogs-android', 'specs')"
+                                    class="px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20 accent-text font-black text-xs transition-colors">
+                                + ⋮ التفاصيل والتحميل
+                            </button>
+                        </div>
+
+                        <div class="relative h-56 sm:h-64 rounded-2xl overflow-hidden bg-slate-950 border border-white/10 flex items-center justify-center">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj2BSAyWCzLGnMhi010gGxBvhGlR2EoAMXWrsOzLMOGLPs2ZPM1bJoyek-&s=10"
+                                 alt="" aria-hidden="true"
+                                 class="absolute inset-0 w-full h-full object-cover blur-xl opacity-40 scale-110">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj2BSAyWCzLGnMhi010gGxBvhGlR2EoAMXWrsOzLMOGLPs2ZPM1bJoyek-&s=10"
+                                 alt="WATCH DOGS Android"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/600x400/070b18/00f0ff?text=WATCH+DOGS+Android';"
+                                 class="relative z-10 w-full h-full object-contain p-2">
+                        </div>
+
+                        <div class="mt-4 flex items-center justify-between gap-3">
+                            <div>
+                                <h2 class="font-gaming text-lg sm:text-xl font-black text-white" dir="ltr">WATCH DOGS Android</h2>
+                                <p class="text-xs text-slate-400 font-semibold mt-0.5">Snapdragon 665+ • RAM 4GB+ • 3.5 GB</p>
+                            </div>
+                            <button onclick="openGameDetails('watch-dogs-android', 'specs')"
+                                    class="px-4 py-2.5 rounded-xl accent-bg text-slate-950 font-black text-xs shadow-lg transition-transform active:scale-95">
+                                تحميل / فحص
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. مكتبة الألعاب المتاحة للتحميل -->
+        <section id="gamesSection" aria-label="قائمة الألعاب المتاحة" class="space-y-7">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-5">
+                <div class="space-y-1">
+                    <div class="flex items-center gap-2 text-xs font-gaming font-bold accent-text uppercase tracking-widest">
+                        <span>// GAME VAULT</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-4xl font-black text-white">الألعاب المتاحة للتحميل</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">
+                        اضغط على <span class="accent-text font-black">+</span> أو <span class="accent-text font-black">⋮</span> في أي بطاقة لقراءة متطلبات الهاتف وفحص توافق جهازك والتحميل
+                    </p>
+                </div>
+
+                <!-- مربع البحث الاحترافي -->
+                <div class="relative w-full md:w-80">
+                    <input type="text" id="searchInput" oninput="filterGames()" placeholder="ابحث عن لعبة..."
+                           class="w-full pl-4 pr-11 py-3.5 rounded-2xl bg-white/[0.04] border border-white/15 focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20 text-sm text-white placeholder-slate-500 outline-none transition-all">
+                    <svg class="w-5 h-5 text-slate-400 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
                     </svg>
                 </div>
             </div>
 
-            <!-- شبكة عرض بطاقات الألعاب -->
-            <div id="gamesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                <!-- يتم حقن بطاقات الألعاب هنا تلقائياً عبر JavaScript -->
-            </div>
+            <!-- شبكة بطاقات الألعاب -->
+            <div id="gamesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"></div>
 
-            <!-- رسالة في حال عدم وجود نتائج بحث -->
-            <div id="emptyState" class="hidden text-center py-16 rounded-3xl bg-slate-900/50 border border-slate-800/80">
-                <p class="text-lg font-bold text-slate-300">لا توجد لعبة مطابقة لبحثك حالياً</p>
-                <button onclick="resetSearch()" class="mt-4 px-5 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-sm transition-colors">
+            <!-- حالة عدم وجود نتائج -->
+            <div id="emptyState" class="hidden text-center py-16 aaa-card rounded-3xl">
+                <p class="text-lg font-extrabold text-slate-200">لم يتم العثور على لعبة مطابقة لبحثك</p>
+                <button onclick="resetSearch()" class="mt-4 px-6 py-2.5 rounded-xl accent-bg text-slate-950 font-black text-sm">
                     عرض جميع الألعاب
                 </button>
             </div>
         </section>
 
+        <!-- 3. بانر أداة البحث الذكي عن الهاتف وفحص التوافق -->
+        <section id="compatBanner" class="aaa-card hud-chamfer p-6 sm:p-9 relative overflow-visible">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-7 space-y-2.5 text-center lg:text-right">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-extrabold">
+                        ⚡ محرك البحث الذكي عن الهواتف (Smart Device Finder)
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white">اكتب اسم هاتفك فقط وسنكشف قوته ومواصفاته فوراً</h2>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        لا تعرف نوع معالجك أو الرام؟ اكتب اسم هاتفك (مثل <span class="accent-text font-bold">Redmi Note 12</span> أو <span class="accent-text font-bold">Poco X3 Pro</span> أو <span class="accent-text font-bold">Samsung A54</span>) وسنعرض لك المعالج، الرام، السطوكاج، الأندرويد، وهل اللعبة مدعومة!
+                    </p>
+                </div>
+
+                <!-- مربع بحث سريع عن الهاتف مباشرة من الصفحة الرئيسية -->
+                <div class="lg:col-span-5 space-y-3">
+                    <div class="relative">
+                        <input type="text" id="heroPhoneSearchInput"
+                               oninput="handleHeroPhoneSearch(this.value)"
+                               onkeydown="if(event.key==='Enter'){event.preventDefault(); launchQuickPhoneCheck();}"
+                               placeholder="اكتب اسم هاتفك هنا... (مثال: Poco X6 Pro)"
+                               class="w-full pl-4 pr-11 py-4 rounded-2xl bg-slate-950/90 border border-white/20 focus:border-cyan-400 text-sm text-white placeholder-slate-400 outline-none shadow-inner">
+                        <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-lg pointer-events-none">📱</span>
+                        <!-- اقتراحات الهواتف الفورية -->
+                        <div id="heroPhoneSuggestions" class="hidden absolute z-30 mt-2 w-full rounded-2xl bg-[#070b18] border border-white/20 shadow-2xl max-h-60 overflow-y-auto divide-y divide-white/5"></div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <button type="button" onclick="launchQuickPhoneCheck()"
+                                class="py-3 px-4 rounded-xl accent-bg text-slate-950 font-black text-xs sm:text-sm shadow-lg transition-transform active:scale-95">
+                            🔍 افحص الهاتف
+                        </button>
+                        <button type="button" onclick="openGameDetails('watch-dogs-android', 'compat', true)"
+                                class="py-3 px-4 rounded-xl bg-white/[0.07] hover:bg-white/[0.12] border border-white/15 text-white font-extrabold text-xs sm:text-sm transition-all active:scale-95">
+                            ⚡ كشف هاتفي تلقائياً
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. قسم تقييم الموقع وتعليقات المجتمع -->
+        <section id="reviewsSection" aria-label="تقييم الموقع والتعليقات" class="aaa-card rounded-3xl p-6 sm:p-9 space-y-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6">
+                <div>
+                    <span class="text-xs font-gaming font-bold text-amber-400 uppercase tracking-widest">// COMMUNITY RATINGS</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">تقييم موقع OMAR GAMING وتعليقات الزوار</h2>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">أضف تقييمك بالنجوم وشارك تجربتك مع مجتمع اللاعبين</p>
+                </div>
+
+                <!-- بطاقة ملخص التقييم -->
+                <div class="flex items-center gap-4 bg-black/50 border border-white/10 px-5 py-4 rounded-2xl">
+                    <div class="text-center">
+                        <div id="siteRatingNumber" class="font-gaming text-3xl sm:text-4xl font-black text-amber-400">5.0</div>
+                        <div class="text-[11px] text-slate-400 font-bold">من 5 نجوم</div>
+                    </div>
+                    <div class="h-10 w-px bg-white/10"></div>
+                    <div>
+                        <div class="text-amber-400 text-lg tracking-wider">★★★★★</div>
+                        <div class="text-xs text-slate-300 font-semibold mt-0.5"><span id="siteReviewCount">3</span> تقييمات وتعليقات</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- نموذج إضافة تقييم وتعليق -->
+                <form onsubmit="submitSiteReview(event)" class="lg:col-span-5 space-y-4 bg-black/45 border border-white/10 p-5 sm:p-6 rounded-2xl h-fit">
+                    <h3 class="text-lg font-black text-white">أضف تقييمك للموقع</h3>
+                    
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-2">التقييم بالنجوم:</label>
+                        <div class="flex items-center gap-1.5">
+                            <button type="button" onclick="setSiteStar(1)" data-star="1" class="site-star-btn text-2xl text-amber-400 transition-transform hover:scale-110">★</button>
+                            <button type="button" onclick="setSiteStar(2)" data-star="2" class="site-star-btn text-2xl text-amber-400 transition-transform hover:scale-110">★</button>
+                            <button type="button" onclick="setSiteStar(3)" data-star="3" class="site-star-btn text-2xl text-amber-400 transition-transform hover:scale-110">★</button>
+                            <button type="button" onclick="setSiteStar(4)" data-star="4" class="site-star-btn text-2xl text-amber-400 transition-transform hover:scale-110">★</button>
+                            <button type="button" onclick="setSiteStar(5)" data-star="5" class="site-star-btn text-2xl text-amber-400 transition-transform hover:scale-110">★</button>
+                            <span id="siteStarLabel" class="text-xs font-extrabold accent-text mr-2">5 / 5 أسطوري</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1.5">الاسم أو اللقب</label>
+                        <input type="text" id="siteReviewerName" required placeholder="مثال: Omar Pro"
+                               class="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/15 focus:border-cyan-400 text-sm text-white outline-none">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1.5">تعليقك</label>
+                        <textarea id="siteReviewComment" rows="3" required placeholder="اكتب رأيك في تصميم الموقع وسرعة التحميل..."
+                                  class="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/15 focus:border-cyan-400 text-sm text-white outline-none resize-none"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl accent-bg text-slate-950 font-black text-sm shadow-lg transition-transform active:scale-95">
+                        نشر التقييم والتعليق
+                    </button>
+                </form>
+
+                <!-- قائمة التعليقات -->
+                <div id="siteReviewsList" class="lg:col-span-7 space-y-4">
+                    <!-- تحقن التعليقات هنا ديناميكياً -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. قسم القنوات الرسمية -->
+        <section id="channelsSection" aria-label="قنوات التواصل الاجتماعي" class="space-y-6">
+            <div class="text-center max-w-2xl mx-auto space-y-2">
+                <span class="text-xs font-gaming font-bold accent-text uppercase tracking-widest">// OFFICIAL NETWORK</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white">انضم إلى قنواتنا الرسمية</h2>
+                <p class="text-xs sm:text-sm text-slate-400">تابع جديد الألعاب والشروحات الحصرية عبر حساباتنا الرسمية</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Telegram -->
+                <a href="https://t.me/omargamingzero" target="_blank" rel="noopener noreferrer"
+                   class="aaa-card rounded-2xl p-5 flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-400 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-gaming text-lg font-black text-white">Telegram</h3>
+                            <p class="text-xs text-sky-300 font-semibold">قناة التيليجرام الرسمية</p>
+                        </div>
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-sky-500 text-slate-950 font-black text-xs">اشتراك</span>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/omarx_gaming?cnvx=MTJrb3E3NG1jYjh4ZQ==" target="_blank" rel="noopener noreferrer"
+                   class="aaa-card rounded-2xl p-5 flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-pink-500/20 border border-pink-400/40 flex items-center justify-center text-pink-400 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-gaming text-lg font-black text-white">Instagram</h3>
+                            <p class="text-xs text-pink-300 font-semibold">حساب الإنستغرام</p>
+                        </div>
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-pink-500 to-purple-600 text-white font-black text-xs">متابعة</span>
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://youtube.com/@ogpro-p4t?si=GczG0fzAxK3fXdMG" target="_blank" rel="noopener noreferrer"
+                   class="aaa-card rounded-2xl p-5 flex items-center justify-between group">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-red-500/20 border border-red-400/40 flex items-center justify-center text-red-400 group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-gaming text-lg font-black text-white">YouTube</h3>
+                            <p class="text-xs text-red-300 font-semibold">قناة اليوتيوب الرسمية</p>
+                        </div>
+                    </div>
+                    <span class="px-3.5 py-1.5 rounded-xl bg-red-600 text-white font-black text-xs">اشتراك</span>
+                </a>
+            </div>
+        </section>
+
     </main>
 
-    <!-- تذييل الصفحة (Footer) -->
-    <footer class="relative z-10 border-t border-slate-800/80 bg-slate-950/90 py-8 mt-12">
+    <!-- =====================================================================
+         شريط تنقل سفلي تلقائي للهواتف (يظهر أوتوماتيكياً في شاشات الهاتف فقط)
+         ===================================================================== -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#040711]/95 backdrop-blur-2xl border-t border-white/10 px-2 py-2 flex items-center justify-around">
+        <a href="#top" class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl accent-text text-[11px] font-extrabold">
+            <span>🏠</span>
+            <span>الرئيسية</span>
+        </a>
+        <a href="#gamesSection" class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-slate-300 hover:text-white text-[11px] font-bold">
+            <span>🎮</span>
+            <span>الألعاب</span>
+        </a>
+        <button onclick="openGameDetails('watch-dogs-android', 'compat')" class="flex flex-col items-center gap-0.5 px-3.5 py-1.5 rounded-xl accent-bg text-slate-950 text-[11px] font-black shadow-lg">
+            <span>📱</span>
+            <span>فحص هاتفي</span>
+        </button>
+        <a href="#reviewsSection" class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-slate-300 hover:text-white text-[11px] font-bold">
+            <span>⭐</span>
+            <span>التقييمات</span>
+        </a>
+        <a href="#channelsSection" class="flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-slate-300 hover:text-white text-[11px] font-bold">
+            <span>📢</span>
+            <span>قنواتنا</span>
+        </a>
+    </nav>
+
+    <!-- تذييل الصفحة -->
+    <footer class="relative z-10 border-t border-white/10 bg-[#020408] py-8 mb-16 lg:mb-0">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-400">
-            <p class="font-semibold">© 2026 <span class="text-cyan-400 font-bold">OMAR GAMING</span> - جميع الحقوق محفوظة</p>
-            <div class="flex items-center gap-5 font-semibold">
+            <p class="font-semibold">© 2026 <span class="font-gaming accent-text font-black">OMAR GAMING</span> — جميع الحقوق محفوظة</p>
+            <div class="flex items-center gap-6 font-bold text-xs">
                 <a href="https://t.me/omargamingzero" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition-colors">Telegram</a>
                 <a href="https://www.instagram.com/omarx_gaming?cnvx=MTJrb3E3NG1jYjh4ZQ==" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition-colors">Instagram</a>
                 <a href="https://youtube.com/@ogpro-p4t?si=GczG0fzAxK3fXdMG" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition-colors">YouTube</a>
@@ -218,34 +545,295 @@
         </div>
     </footer>
 
-    <!-- إشعار منبثق (Toast Notification) بديل لـ alert -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
-        <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-slate-900 border border-cyan-500/40 shadow-2xl shadow-cyan-500/20 text-white text-sm font-bold">
-            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+    <!-- =====================================================================
+         نافذة التفاصيل وفحص توافق الهاتف والتحميل (+ / ⋮ Modal)
+         ===================================================================== -->
+    <div id="gameModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-lg overflow-y-auto">
+        <div class="relative w-full max-w-3xl rounded-3xl bg-[#070b18] border border-white/20 shadow-2xl overflow-hidden my-auto animate-modal">
+            
+            <!-- رأس النافذة -->
+            <div class="flex items-center justify-between px-5 sm:px-7 py-4 bg-white/[0.03] border-b border-white/10">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-xl accent-bg text-slate-950 flex items-center justify-center font-black text-base">+⋮</span>
+                    <div>
+                        <h3 id="modalGameTitle" class="font-gaming text-base sm:text-xl font-black text-white" dir="ltr">WATCH DOGS Android</h3>
+                        <p class="text-xs text-slate-400 font-semibold">مواصفات الهاتف • فحص Snapdragon • التحميل المباشر</p>
+                    </div>
+                </div>
+                <button onclick="closeGameModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-rose-500/20 hover:text-rose-400 text-slate-200 flex items-center justify-center font-bold transition-colors">
+                    ✕
+                </button>
+            </div>
+
+            <!-- شريط التبويبات -->
+            <div class="flex border-b border-white/10 bg-black/40 px-4 sm:px-7 gap-2 overflow-x-auto">
+                <button onclick="switchModalTab('specs')" id="tabBtnSpecs" class="py-3.5 px-4 text-xs sm:text-sm font-extrabold border-b-2 border-cyan-400 accent-text whitespace-nowrap">
+                    📋 مواصفات الهاتف والتحميل
+                </button>
+                <button onclick="switchModalTab('compat')" id="tabBtnCompat" class="py-3.5 px-4 text-xs sm:text-sm font-extrabold border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">
+                    📱 فحص توافق هاتفك
+                </button>
+                <button onclick="switchModalTab('reviews')" id="tabBtnReviews" class="py-3.5 px-4 text-xs sm:text-sm font-extrabold border-b-2 border-transparent text-slate-400 hover:text-white whitespace-nowrap">
+                    ⭐ تقييمات وتعليقات اللعبة
+                </button>
+            </div>
+
+            <!-- محتوى التبويبات -->
+            <div class="p-5 sm:p-7 max-h-[75vh] overflow-y-auto">
+
+                <!-- التبويب 1: مواصفات الهاتف المطلوبة وأزرار التحميل -->
+                <div id="modalTabSpecs" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div class="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
+                            <span class="text-xs text-emerald-300 font-bold block mb-1">⚡ دعم معالجات Snapdragon</span>
+                            <span id="specSnapdragon" class="text-sm sm:text-base font-black text-white">مدعوم (Snapdragon 665 فأعلى)</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                            <span class="text-xs text-slate-400 font-bold block mb-1">⚙️ المعالجات الأخرى (MediaTek / Exynos)</span>
+                            <span id="specOtherCpu" class="text-sm sm:text-base font-black text-slate-100">Helio G90T / Dimensity 700+</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                            <span class="text-xs text-slate-400 font-bold block mb-1">🧠 الذاكرة العشوائية (RAM)</span>
+                            <span id="specRam" class="text-sm sm:text-base font-black accent-text">4 GB كحد أدنى / 6 GB موصى به</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+                            <span class="text-xs text-slate-400 font-bold block mb-1">💾 المساحة ونظام الأندرويد</span>
+                            <span id="specStorageAndroid" class="text-sm sm:text-base font-black text-white">3.5 GB مساحة • Android 9.0+</span>
+                        </div>
+                    </div>
+
+                    <div id="specGpuNote" class="p-4 rounded-2xl bg-cyan-500/10 border border-cyan-500/25 text-xs sm:text-sm text-cyan-200 font-semibold"></div>
+
+                    <!-- قسم التحميل المباشر داخل نافذة الثلاث نقاط -->
+                    <div class="pt-2 border-t border-white/10 space-y-3">
+                        <h4 class="text-sm font-black text-white">روابط التحميل المباشرة:</h4>
+                        <div id="modalDownloadButtons" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+                    </div>
+                </div>
+
+                <!-- التبويب 2: فاحص توافق هاتف الزائر الذكي -->
+                <div id="modalTabCompat" class="hidden space-y-5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-white/[0.04] border border-white/15">
+                        <p class="text-xs sm:text-sm text-slate-200 font-semibold">
+                            اكتب اسم هاتفك فقط وسنستخرج <span class="accent-text font-black">المعالج، الرام، السطوكاج، والأندرويد</span> ونفحص توافقه مع <span id="compatGameName" class="font-black text-white">اللعبة</span>:
+                        </p>
+                        <button type="button" onclick="detectCurrentDevice()"
+                                class="px-3.5 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-300 font-extrabold text-xs whitespace-nowrap transition-all active:scale-95">
+                            ⚡ كشف هاتفي الحالي تلقائياً
+                        </button>
+                    </div>
+
+                    <!-- حقل البحث الذكي عن اسم الهاتف -->
+                    <div class="relative">
+                        <label class="block text-xs font-extrabold text-slate-300 mb-1.5">ابحث باسم هاتفك (أي هاتف أندرويد أو آيفون):</label>
+                        <div class="flex gap-2">
+                            <div class="relative flex-grow">
+                                <input type="text" id="smartPhoneSearchInput"
+                                       oninput="handleModalPhoneSearch(this.value)"
+                                       onkeydown="if(event.key==='Enter'){event.preventDefault(); searchAndAnalyzePhone();}"
+                                       placeholder="اكتب اسم هاتفك مثل: Redmi Note 13 / Samsung A54 / Infinix GT 20..."
+                                       class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-white/20 focus:border-cyan-400 text-sm text-white placeholder-slate-500 outline-none">
+                                <!-- قائمة الاقتراحات التلقائية -->
+                                <div id="modalPhoneSuggestions" class="hidden absolute z-30 mt-1.5 w-full rounded-2xl bg-[#090f22] border border-white/20 shadow-2xl max-h-56 overflow-y-auto divide-y divide-white/5"></div>
+                            </div>
+                            <button type="button" onclick="searchAndAnalyzePhone()"
+                                    class="px-5 py-3.5 rounded-xl accent-bg text-slate-950 font-black text-xs sm:text-sm whitespace-nowrap shadow-lg active:scale-95">
+                                بحث وتحليل
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة المواصفات المستخرجة تلقائياً للهاتف -->
+                    <div id="detectedPhoneCard" class="hidden rounded-2xl bg-black/60 border border-white/15 p-4 sm:p-5 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3">
+                            <div>
+                                <span class="text-[11px] text-slate-400 font-bold block">الهاتف المحدد:</span>
+                                <h4 id="detectedModelTitle" class="font-gaming text-base sm:text-lg font-black text-white" dir="ltr">Phone Model</h4>
+                            </div>
+                            <span id="detectedPowerBadge" class="px-3.5 py-1.5 rounded-xl text-xs font-black bg-emerald-500/20 border border-emerald-400/40 text-emerald-300">
+                                🔥 قوي جداً للألعاب
+                            </span>
+                        </div>
+
+                        <!-- شبكة قراءة المواصفات (المعالج + الرام + السطوكاج + الأندرويد) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="p-3.5 rounded-xl bg-white/[0.04] border border-white/10">
+                                <span class="text-[11px] text-slate-400 font-bold block">⚙️ المعالج المكتشف (CPU / SoC):</span>
+                                <span id="detectedCpuText" class="text-xs sm:text-sm font-black accent-text mt-0.5 block" dir="ltr">Qualcomm Snapdragon</span>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-between gap-2">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 font-bold block">🧠 الرام (RAM):</span>
+                                    <span id="detectedRamText" class="text-xs sm:text-sm font-black text-white mt-0.5 block">8 GB</span>
+                                </div>
+                                <select id="overrideRamSelect" onchange="recalculateCurrentPhone()" title="تعديل الرام إذا كانت نسختك مختلفة"
+                                        class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-white/15 text-xs text-slate-200 outline-none">
+                                    <option value="2">2 GB</option>
+                                    <option value="3">3 GB</option>
+                                    <option value="4">4 GB</option>
+                                    <option value="6">6 GB</option>
+                                    <option value="8" selected>8 GB</option>
+                                    <option value="12">12 GB</option>
+                                    <option value="16">16 GB</option>
+                                </select>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-between gap-2">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 font-bold block">💾 السطوكاج (Storage):</span>
+                                    <span id="detectedStorageText" class="text-xs sm:text-sm font-black text-white mt-0.5 block">128 GB</span>
+                                </div>
+                                <select id="overrideStorageSelect" onchange="recalculateCurrentPhone()" title="تعديل سعة التخزين"
+                                        class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-white/15 text-xs text-slate-200 outline-none">
+                                    <option value="32">32 GB</option>
+                                    <option value="64">64 GB</option>
+                                    <option value="128" selected>128 GB</option>
+                                    <option value="256">256 GB</option>
+                                    <option value="512">512 GB</option>
+                                </select>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-white/[0.04] border border-white/10 flex items-center justify-between gap-2">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 font-bold block">🤖 نظام الأندرويد (Android):</span>
+                                    <span id="detectedAndroidText" class="text-xs sm:text-sm font-black text-white mt-0.5 block">Android 13</span>
+                                </div>
+                                <select id="overrideAndroidSelect" onchange="recalculateCurrentPhone()" title="تعديل إصدار الأندرويد"
+                                        class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-white/15 text-xs text-slate-200 outline-none">
+                                    <option value="8">Android 8</option>
+                                    <option value="9">Android 9</option>
+                                    <option value="10">Android 10</option>
+                                    <option value="11">Android 11</option>
+                                    <option value="12">Android 12</option>
+                                    <option value="13" selected>Android 13</option>
+                                    <option value="14">Android 14</option>
+                                    <option value="15">Android 15</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- نتيجة التوافق النهائية مع اللعبة -->
+                    <div id="compatResultBox" class="hidden p-5 rounded-2xl border space-y-3"></div>
+                </div>
+
+                <!-- التبويب 3: تقييمات وتعليقات اللعبة -->
+                <div id="modalTabReviews" class="hidden space-y-5">
+                    <form onsubmit="submitGameReview(event)" class="p-4 rounded-2xl bg-black/50 border border-white/10 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-sm font-extrabold text-white">قيّم تجربتك لهذه اللعبة:</span>
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" onclick="setGameStar(1)" data-gstar="1" class="game-star-btn text-xl text-amber-400">★</button>
+                                <button type="button" onclick="setGameStar(2)" data-gstar="2" class="game-star-btn text-xl text-amber-400">★</button>
+                                <button type="button" onclick="setGameStar(3)" data-gstar="3" class="game-star-btn text-xl text-amber-400">★</button>
+                                <button type="button" onclick="setGameStar(4)" data-gstar="4" class="game-star-btn text-xl text-amber-400">★</button>
+                                <button type="button" onclick="setGameStar(5)" data-gstar="5" class="game-star-btn text-xl text-amber-400">★</button>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <input type="text" id="gameReviewerName" required placeholder="اسمك"
+                                   class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-white/15 focus:border-cyan-400 text-xs sm:text-sm text-white outline-none">
+                            <input type="text" id="gameReviewerDevice" placeholder="نوع هاتفك (مثال: Snapdragon 860)"
+                                   class="px-3.5 py-2.5 rounded-xl bg-slate-950 border border-white/15 focus:border-cyan-400 text-xs sm:text-sm text-white outline-none">
+                        </div>
+                        <textarea id="gameReviewText" rows="2" required placeholder="هل اشتغلت اللعبة بسلاسة على هاتفك؟"
+                                  class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-white/15 focus:border-cyan-400 text-xs sm:text-sm text-white outline-none resize-none"></textarea>
+                        <button type="submit" class="px-5 py-2.5 rounded-xl accent-bg text-slate-950 font-black text-xs sm:text-sm">
+                            إرسال تقييم اللعبة
+                        </button>
+                    </form>
+
+                    <div id="gameReviewsList" class="space-y-3"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- إشعار منبثق (Toast) -->
+    <div id="toast" class="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+        <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-[#070b18] border border-white/20 shadow-2xl text-white text-xs sm:text-sm font-bold">
+            <span class="w-2.5 h-2.5 rounded-full accent-bg"></span>
             <span id="toastMessage">تم بنجاح!</span>
         </div>
     </div>
 
     <script>
-        // قائمة الألعاب المتاحة (تدار مباشرة من قبل مطور الموقع)
+        // =========================================================================
+        // 1. إدارة الثيمات (تغيير الألوان بضغطة واحدة)
+        // =========================================================================
+        const themes = [
+            { id: 'cyan', label: 'Cyber Cyan' },
+            { id: 'crimson', label: 'Crimson Fury' },
+            { id: 'emerald', label: 'Matrix Green' },
+            { id: 'royal', label: 'Royal Violet' }
+        ];
+        let currentThemeIndex = 0;
+
+        function cycleTheme() {
+            currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+            const selected = themes[currentThemeIndex];
+            document.getElementById('rootBody').setAttribute('data-theme', selected.id);
+            document.getElementById('themeNameLabel').textContent = selected.label;
+            showToast(`تم تفعيل ستايل: ${selected.label}`);
+        }
+
+        // =========================================================================
+        // 2. قاعدة بيانات الألعاب والمراجعات
+        // =========================================================================
         const gamesList = [
             {
                 id: 'watch-dogs-android',
                 title: 'WATCH DOGS Android',
-                tag: 'Android • نسخة الأندرويد',
+                tag: 'Android • عالم مفتوح وأكشن',
                 image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj2BSAyWCzLGnMhi010gGxBvhGlR2EoAMXWrsOzLMOGLPs2ZPM1bJoyek-&s=10',
                 fileUrl: 'https://ankergames.net/game/watch-dogs',
-                apkUrl: 'https://www.mediafire.com/file/fk36ccjr3ra7eps/WatchDogs-Android-Lazy-0.1.2.apk/file'
+                apkUrl: 'https://www.mediafire.com/file/fk36ccjr3ra7eps/WatchDogs-Android-Lazy-0.1.2.apk/file',
+                requirements: {
+                    snapdragonStatus: 'مدعوم بقوة (Snapdragon 665 / 720G / 845 فأعلى)',
+                    otherCpuStatus: 'MediaTek Helio G90T / Dimensity 700 أو Exynos 9611+',
+                    minRam: 4,
+                    recRam: 6,
+                    storageGb: 3.5,
+                    minAndroid: 9,
+                    gpuNote: 'يوصى بمعالج رسوميات Adreno 610 أو Mali-G76 فأعلى لتشغيل اللعبة بدون تقطيع.'
+                },
+                reviews: [
+                    { name: 'Youssef Gamer', device: 'Snapdragon 860 • 8GB RAM', stars: 5, text: 'اللعبة شغالة بسلاسة عالية ورابط التحميل مباشر وسريع جداً!' },
+                    { name: 'Karim DZ', device: 'Helio G99 • 6GB RAM', stars: 5, text: 'ميزة فحص الهاتف قبل التحميل أسطورية، اشتغلت معي بدون مشاكل.' }
+                ]
             }
         ];
 
-        // عرض البطاقات داخل الشبكة
+        const defaultSiteReviews = [
+            { name: 'Mehdi Maroc', stars: 5, text: 'أفضل موقع عربي لتحميل ألعاب الموبايل بروابط مباشرة، الديزاين الجديد خيالي!' },
+            { name: 'Sami Pro', stars: 5, text: 'فكرة الضغط على ثلاث نقاط وفحص المعالج Snapdragon والرام فكرة عبقرية.' },
+            { name: 'Anas Gaming', stars: 5, text: 'الموقع سريع جداً على الهاتف والبيسي بدون أي تعقيد.' }
+        ];
+
+        let siteReviews = [];
+        try {
+            const saved = localStorage.getItem('omar_gaming_site_reviews');
+            siteReviews = saved ? JSON.parse(saved) : [...defaultSiteReviews];
+        } catch (e) {
+            siteReviews = [...defaultSiteReviews];
+        }
+
+        let selectedSiteStar = 5;
+        let selectedGameStar = 5;
+        let activeGameId = gamesList[0].id;
+
+        // =========================================================================
+        // 3. عرض وتصفية بطاقات الألعاب
+        // =========================================================================
         function renderGames(filterText = '') {
             const grid = document.getElementById('gamesGrid');
             const emptyState = document.getElementById('emptyState');
+            const query = filterText.trim().toLowerCase();
 
-            const filtered = gamesList.filter(game =>
-                game.title.toLowerCase().includes(filterText.trim().toLowerCase())
+            const filtered = gamesList.filter(g =>
+                g.title.toLowerCase().includes(query) || (g.tag && g.tag.toLowerCase().includes(query))
             );
 
             if (filtered.length === 0) {
@@ -255,82 +843,704 @@
             }
 
             emptyState.classList.add('hidden');
-            grid.innerHTML = filtered.map(game => `
-                <article class="group rounded-3xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 overflow-hidden shadow-xl hover:shadow-2xl hover:shadow-cyan-500/10 transition-all duration-300 flex flex-col">
-                    <!-- حاوية صورة اللعبة بتصميم مزدوج لضمان وضوح أي مقاس صورة -->
-                    <div class="relative h-64 w-full bg-slate-950 overflow-hidden flex items-center justify-center">
-                        <!-- خلفية ضبابية من نفس الصورة -->
-                        <img src="${game.image}" alt="" aria-hidden="true"
-                             onerror="this.style.display='none'"
-                             class="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none">
-                        
-                        <!-- الصورة الأساسية الواضحة -->
-                        <img src="${game.image}" alt="${game.title}"
-                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/0f172a/38bdf8?text=${encodeURIComponent(game.title)}';"
-                             class="relative z-10 w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500">
+            grid.innerHTML = filtered.map(game => {
+                const avgRating = game.reviews && game.reviews.length
+                    ? (game.reviews.reduce((sum, r) => sum + r.stars, 0) / game.reviews.length).toFixed(1)
+                    : '5.0';
 
-                        <!-- شارة التصنيف -->
-                        <div class="absolute top-3.5 right-3.5 z-20 px-3 py-1 rounded-xl bg-slate-950/80 backdrop-blur-md border border-slate-700/80 text-xs font-bold text-cyan-400">
-                            ${game.tag || 'تحميل مباشر'}
-                        </div>
-                    </div>
+                return `
+                <article class="aaa-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <!-- صورة اللعبة مع شارة التقييم وزر الثلاث نقاط / بلس -->
+                        <div class="relative h-60 w-full bg-[#050814] overflow-hidden flex items-center justify-center border-b border-white/10">
+                            <img src="${game.image}" alt="" aria-hidden="true"
+                                 onerror="this.style.display='none'"
+                                 class="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none">
+                            <img src="${game.image}" alt="${game.title}"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/600x400/050814/00f0ff?text=${encodeURIComponent(game.title)}';"
+                                 class="relative z-10 w-full h-full object-contain p-2.5 group-hover:scale-105 transition-transform duration-500">
 
-                    <!-- تفاصيل اللعبة وأزرار التحميل -->
-                    <div class="p-6 flex-grow flex flex-col justify-between space-y-5">
-                        <div class="flex items-center justify-between gap-2">
-                            <h3 class="text-xl sm:text-2xl font-black text-white tracking-wide" dir="ltr">${game.title}</h3>
-                            <button onclick="copyGameLink('${game.apkUrl || game.fileUrl}')" title="نسخ رابط التحميل"
-                                    class="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-cyan-400 transition-colors active:scale-95">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                                </svg>
+                            <!-- شارة التقييم -->
+                            <div class="absolute top-3.5 right-3.5 z-20 flex items-center gap-1.5 px-3 py-1 rounded-xl bg-black/80 backdrop-blur-md border border-white/15 text-xs font-extrabold">
+                                <span class="text-amber-400">★ ${avgRating}</span>
+                                <span class="text-slate-400">(${game.reviews.length})</span>
+                            </div>
+
+                            <!-- زر بلس / ثلاث نقاط (+ ⋮) لفتح مواصفات الهاتف وفحص التوافق والتحميل -->
+                            <button onclick="openGameDetails('${game.id}', 'specs')"
+                                    title="اضغط لقراءة مواصفات الهاتف وفحص التوافق والتحميل"
+                                    class="absolute top-3.5 left-3.5 z-20 flex items-center gap-1.5 px-3.5 py-2 rounded-xl accent-bg text-slate-950 font-black text-xs shadow-lg hover:scale-105 active:scale-95 transition-transform">
+                                <span class="text-sm leading-none">+</span>
+                                <span>⋮</span>
+                                <span>المواصفات</span>
                             </button>
                         </div>
 
-                        <!-- أزرار التحميل -->
-                        <div class="space-y-3 pt-1">
-                            <!-- رابط APK للأندرويد -->
-                            ${game.apkUrl ? `
-                            <a href="${game.apkUrl}" target="_blank" rel="noopener noreferrer"
-                               onclick="showToast('جاري التوجه لرابط تحميل APK للأندرويد...')"
-                               class="w-full flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/25 transition-all active:scale-95">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-                                </svg>
-                                <span>تحميل APK للأندرويد</span>
-                            </a>
-                            ` : ''}
+                        <!-- معلومات البطاقة -->
+                        <div class="p-5 sm:p-6 space-y-4">
+                            <div class="flex items-start justify-between gap-2">
+                                <div>
+                                    <span class="text-[11px] font-bold accent-text block mb-1">${game.tag}</span>
+                                    <h3 class="font-gaming text-xl font-black text-white tracking-wide" dir="ltr">${game.title}</h3>
+                                </div>
+                                <button onclick="copyGameLink('${game.apkUrl || game.fileUrl}')" title="نسخ رابط التحميل"
+                                        class="p-2.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.12] border border-white/10 text-slate-300 hover:text-white transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                    </svg>
+                                </button>
+                            </div>
 
-                            <!-- رابط ملف اللعبة -->
-                            ${game.fileUrl ? `
-                            <a href="${game.fileUrl}" target="_blank" rel="noopener noreferrer"
-                               onclick="showToast('جاري التوجه لصفحة تحميل ملف اللعبة...')"
-                               class="w-full flex items-center justify-center gap-2.5 py-3.5 px-5 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-cyan-500/25 transition-all active:scale-95">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                                </svg>
-                                <span>تحميل ملف اللعبة</span>
-                            </a>
-                            ` : ''}
+                            <!-- شريط متطلبات سريع -->
+                            <div class="grid grid-cols-3 gap-2 text-center">
+                                <div class="p-2 rounded-xl bg-white/[0.03] border border-white/10">
+                                    <span class="block text-[10px] text-slate-400 font-bold">المعالج</span>
+                                    <span class="text-xs font-extrabold text-emerald-400">Snapdragon</span>
+                                </div>
+                                <div class="p-2 rounded-xl bg-white/[0.03] border border-white/10">
+                                    <span class="block text-[10px] text-slate-400 font-bold">الرام</span>
+                                    <span class="text-xs font-extrabold text-white">${game.requirements.minRam}GB+</span>
+                                </div>
+                                <div class="p-2 rounded-xl bg-white/[0.03] border border-white/10">
+                                    <span class="block text-[10px] text-slate-400 font-bold">الحجم</span>
+                                    <span class="text-xs font-extrabold accent-text">${game.requirements.storageGb}GB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- أزرار التحكم أسفل البطاقة -->
+                    <div class="px-5 sm:px-6 pb-6 space-y-2.5">
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button onclick="openGameDetails('${game.id}', 'compat')"
+                                    class="py-3 px-3 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-extrabold text-xs transition-all active:scale-95">
+                                📱 فحص هاتفي
+                            </button>
+                            <button onclick="openGameDetails('${game.id}', 'specs')"
+                                    class="py-3 px-3 rounded-xl accent-bg text-slate-950 font-black text-xs shadow-lg transition-transform active:scale-95">
+                                ⬇️ تحميل اللعبة
+                            </button>
                         </div>
                     </div>
                 </article>
-            `).join('');
+                `;
+            }).join('');
         }
 
-        // تصفية الألعاب حسب البحث
         function filterGames() {
-            const val = document.getElementById('searchInput').value;
-            renderGames(val);
+            renderGames(document.getElementById('searchInput').value);
         }
 
-        // إعادة ضبط البحث
         function resetSearch() {
             document.getElementById('searchInput').value = '';
             renderGames('');
         }
 
-        // نسخ الرابط إلى الحافظة بطريقة متوافقة مع المتصفحات
+        // =========================================================================
+        // 4. نافذة التفاصيل ومحرك البحث الذكي عن الهواتف (+ / ⋮ Modal)
+        // =========================================================================
+        const phoneDatabase = [
+            // Xiaomi / Redmi / Poco
+            { name: 'Poco X3 Pro', cpu: 'Qualcomm Snapdragon 860 (7nm)', family: 'snapdragon', cpuScore: 86, ram: 8, storage: 256, android: 13 },
+            { name: 'Poco X6 Pro 5G', cpu: 'MediaTek Dimensity 8300 Ultra (4nm)', family: 'mediatek', cpuScore: 95, ram: 12, storage: 512, android: 14 },
+            { name: 'Poco X6 5G', cpu: 'Qualcomm Snapdragon 7s Gen 2 (4nm)', family: 'snapdragon', cpuScore: 82, ram: 8, storage: 256, android: 14 },
+            { name: 'Poco F5', cpu: 'Qualcomm Snapdragon 7+ Gen 2 (4nm)', family: 'snapdragon', cpuScore: 93, ram: 12, storage: 256, android: 14 },
+            { name: 'Poco F6', cpu: 'Qualcomm Snapdragon 8s Gen 3 (4nm)', family: 'snapdragon', cpuScore: 97, ram: 12, storage: 512, android: 14 },
+            { name: 'Poco M6 Pro', cpu: 'MediaTek Helio G99 Ultra (6nm)', family: 'mediatek', cpuScore: 70, ram: 8, storage: 256, android: 14 },
+            { name: 'Redmi Note 13 Pro+ 5G', cpu: 'MediaTek Dimensity 7200 Ultra (4nm)', family: 'mediatek', cpuScore: 84, ram: 12, storage: 512, android: 14 },
+            { name: 'Redmi Note 13 Pro 5G', cpu: 'Qualcomm Snapdragon 7s Gen 2 (4nm)', family: 'snapdragon', cpuScore: 82, ram: 8, storage: 256, android: 14 },
+            { name: 'Redmi Note 13', cpu: 'Qualcomm Snapdragon 685 (6nm)', family: 'snapdragon', cpuScore: 65, ram: 8, storage: 256, android: 14 },
+            { name: 'Redmi Note 12 Pro 5G', cpu: 'MediaTek Dimensity 1080 (6nm)', family: 'mediatek', cpuScore: 78, ram: 8, storage: 256, android: 13 },
+            { name: 'Redmi Note 12', cpu: 'Qualcomm Snapdragon 685 (6nm)', family: 'snapdragon', cpuScore: 64, ram: 6, storage: 128, android: 13 },
+            { name: 'Redmi Note 11', cpu: 'Qualcomm Snapdragon 680 (6nm)', family: 'snapdragon', cpuScore: 60, ram: 4, storage: 128, android: 12 },
+            { name: 'Redmi Note 10 Pro', cpu: 'Qualcomm Snapdragon 732G (8nm)', family: 'snapdragon', cpuScore: 75, ram: 8, storage: 128, android: 13 },
+            { name: 'Redmi Note 9 Pro', cpu: 'Qualcomm Snapdragon 720G (8nm)', family: 'snapdragon', cpuScore: 72, ram: 6, storage: 128, android: 12 },
+            { name: 'Redmi Note 8 Pro', cpu: 'MediaTek Helio G90T (12nm)', family: 'mediatek', cpuScore: 68, ram: 6, storage: 128, android: 11 },
+            { name: 'Redmi 13C', cpu: 'MediaTek Helio G85 (12nm)', family: 'mediatek', cpuScore: 54, ram: 6, storage: 128, android: 14 },
+            { name: 'Redmi 12', cpu: 'MediaTek Helio G88 (12nm)', family: 'mediatek', cpuScore: 56, ram: 8, storage: 128, android: 13 },
+            { name: 'Redmi 9A', cpu: 'MediaTek Helio G25 (12nm)', family: 'mediatek', cpuScore: 30, ram: 2, storage: 32, android: 10 },
+            { name: 'Redmi 9C', cpu: 'MediaTek Helio G35 (12nm)', family: 'mediatek', cpuScore: 35, ram: 3, storage: 64, android: 10 },
+            // Samsung Galaxy
+            { name: 'Samsung Galaxy S24 Ultra', cpu: 'Qualcomm Snapdragon 8 Gen 3 (4nm)', family: 'snapdragon', cpuScore: 99, ram: 12, storage: 512, android: 14 },
+            { name: 'Samsung Galaxy S23 Ultra', cpu: 'Qualcomm Snapdragon 8 Gen 2 (4nm)', family: 'snapdragon', cpuScore: 98, ram: 12, storage: 256, android: 14 },
+            { name: 'Samsung Galaxy S22 Ultra', cpu: 'Qualcomm Snapdragon 8 Gen 1 / Exynos 2200', family: 'snapdragon', cpuScore: 92, ram: 12, storage: 256, android: 14 },
+            { name: 'Samsung Galaxy S21 FE', cpu: 'Qualcomm Snapdragon 888 / Exynos 2100', family: 'snapdragon', cpuScore: 88, ram: 8, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A55 5G', cpu: 'Samsung Exynos 1480 (4nm)', family: 'exynos', cpuScore: 83, ram: 8, storage: 256, android: 14 },
+            { name: 'Samsung Galaxy A54 5G', cpu: 'Samsung Exynos 1380 (5nm)', family: 'exynos', cpuScore: 78, ram: 8, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A52s 5G', cpu: 'Qualcomm Snapdragon 778G (6nm)', family: 'snapdragon', cpuScore: 81, ram: 8, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A35 5G', cpu: 'Samsung Exynos 1380 (5nm)', family: 'exynos', cpuScore: 77, ram: 8, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A34 5G', cpu: 'MediaTek Dimensity 1080 (6nm)', family: 'mediatek', cpuScore: 76, ram: 8, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A25 5G', cpu: 'Samsung Exynos 1280 (5nm)', family: 'exynos', cpuScore: 68, ram: 6, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A24', cpu: 'MediaTek Helio G99 (6nm)', family: 'mediatek', cpuScore: 69, ram: 6, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A15', cpu: 'MediaTek Helio G99 (6nm)', family: 'mediatek', cpuScore: 67, ram: 6, storage: 128, android: 14 },
+            { name: 'Samsung Galaxy A14', cpu: 'MediaTek Helio G80 / Exynos 850', family: 'mediatek', cpuScore: 52, ram: 4, storage: 64, android: 13 },
+            { name: 'Samsung Galaxy A12', cpu: 'MediaTek Helio P35 (12nm)', family: 'mediatek', cpuScore: 38, ram: 4, storage: 64, android: 12 },
+            // Infinix & Tecno
+            { name: 'Infinix GT 20 Pro', cpu: 'MediaTek Dimensity 8200 Ultimate (4nm)', family: 'mediatek', cpuScore: 93, ram: 12, storage: 256, android: 14 },
+            { name: 'Infinix GT 10 Pro', cpu: 'MediaTek Dimensity 8050 (6nm)', family: 'mediatek', cpuScore: 85, ram: 8, storage: 256, android: 13 },
+            { name: 'Infinix Note 40 Pro', cpu: 'MediaTek Helio G99 Ultimate (6nm)', family: 'mediatek', cpuScore: 71, ram: 8, storage: 256, android: 14 },
+            { name: 'Infinix Note 30 Pro', cpu: 'MediaTek Helio G99 (6nm)', family: 'mediatek', cpuScore: 70, ram: 8, storage: 256, android: 13 },
+            { name: 'Infinix Hot 40 Pro', cpu: 'MediaTek Helio G99 (6nm)', family: 'mediatek', cpuScore: 68, ram: 8, storage: 256, android: 13 },
+            { name: 'Tecno Camon 30 Pro', cpu: 'MediaTek Dimensity 8200 Ultimate (4nm)', family: 'mediatek', cpuScore: 92, ram: 12, storage: 512, android: 14 },
+            { name: 'Tecno Pova 6 Pro', cpu: 'MediaTek Dimensity 6080 (6nm)', family: 'mediatek', cpuScore: 72, ram: 12, storage: 256, android: 14 },
+            { name: 'Tecno Spark 20 Pro', cpu: 'MediaTek Helio G99 (6nm)', family: 'mediatek', cpuScore: 68, ram: 8, storage: 256, android: 13 },
+            // Oppo / Realme / OnePlus / Huawei
+            { name: 'Oppo Reno 11 F 5G', cpu: 'MediaTek Dimensity 7050 (6nm)', family: 'mediatek', cpuScore: 78, ram: 8, storage: 256, android: 14 },
+            { name: 'Oppo Reno 8T', cpu: 'MediaTek Helio G99 (6nm)', family: 'mediatek', cpuScore: 69, ram: 8, storage: 256, android: 13 },
+            { name: 'Oppo A78', cpu: 'Qualcomm Snapdragon 680 (6nm)', family: 'snapdragon', cpuScore: 61, ram: 8, storage: 256, android: 13 },
+            { name: 'Realme 12 Pro+ 5G', cpu: 'Qualcomm Snapdragon 7s Gen 2 (4nm)', family: 'snapdragon', cpuScore: 82, ram: 12, storage: 256, android: 14 },
+            { name: 'Realme 11 Pro', cpu: 'MediaTek Dimensity 7050 (6nm)', family: 'mediatek', cpuScore: 78, ram: 8, storage: 256, android: 13 },
+            { name: 'Realme C55', cpu: 'MediaTek Helio G88 (12nm)', family: 'mediatek', cpuScore: 56, ram: 8, storage: 256, android: 13 },
+            { name: 'OnePlus 12', cpu: 'Qualcomm Snapdragon 8 Gen 3 (4nm)', family: 'snapdragon', cpuScore: 99, ram: 16, storage: 512, android: 14 },
+            { name: 'OnePlus Nord 3', cpu: 'MediaTek Dimensity 9000 (4nm)', family: 'mediatek', cpuScore: 93, ram: 16, storage: 256, android: 14 },
+            { name: 'Huawei Nova 11', cpu: 'Qualcomm Snapdragon 778G (6nm)', family: 'snapdragon', cpuScore: 80, ram: 8, storage: 256, android: 12 }
+        ];
+
+        let currentAnalyzedPhone = null;
+
+        // محرك استنتاج ذكي لأي هاتف غير موجود حرفياً في القائمة
+        function inferSpecsFromUnknownPhone(rawName) {
+            const q = rawName.trim();
+            const lower = q.toLowerCase();
+
+            // البحث عن تطابق جزئي ذكي أولاً
+            const exact = phoneDatabase.find(p => p.name.toLowerCase() === lower);
+            if (exact) return { ...exact };
+
+            const partial = phoneDatabase.find(p =>
+                lower.includes(p.name.toLowerCase()) || p.name.toLowerCase().includes(lower)
+            );
+            if (partial && lower.length >= 5) return { ...partial, name: q };
+
+            // تحليل ذكي بناءً على العلامة التجارية والفئة
+            let cpu = 'Qualcomm Snapdragon / Octa-Core';
+            let family = 'snapdragon';
+            let cpuScore = 68;
+            let ram = 6;
+            let storage = 128;
+            let android = 13;
+
+            const isUltraOrFlagship = /ultra|pro max|gt|rog|redmagic|s2[2-5]|1[3-5]\s*pro|f[5-7]|oneplus 1[1-3]/.test(lower);
+            const isUpperMid = /pro\+|pro|note 1[2-5]|a5[2-6]|a7[2-4]|x[5-7]|reno|dimensity|snapdragon 7|snapdragon 8/.test(lower);
+            const isBudget = /a0[1-6]|a1[0-4]|9a|9c|10a|12c|13c|spark|smart|lite|go|c[1-3][0-9]/.test(lower);
+
+            if (/samsung|galaxy/.test(lower)) {
+                if (isUltraOrFlagship) {
+                    cpu = 'Qualcomm Snapdragon 8 Gen Series / Exynos Flagship';
+                    family = 'snapdragon'; cpuScore = 95; ram = 12; storage = 256; android = 14;
+                } else if (isUpperMid) {
+                    cpu = 'Samsung Exynos / Qualcomm Snapdragon 7 Series';
+                    family = 'exynos'; cpuScore = 78; ram = 8; storage = 128; android = 14;
+                } else if (isBudget) {
+                    cpu = 'MediaTek Helio / Exynos Entry-Level';
+                    family = 'mediatek'; cpuScore = 45; ram = 4; storage: 64; android: 13;
+                } else {
+                    cpu = 'Samsung Exynos / MediaTek Helio G99';
+                    family = 'exynos'; cpuScore = 66; ram = 6; storage: 128; android: 13;
+                }
+            } else if (/poco|redmi|xiaomi/.test(lower)) {
+                if (isUltraOrFlagship) {
+                    cpu = 'Qualcomm Snapdragon 8 / Dimensity 8000+ Series';
+                    family = 'snapdragon'; cpuScore = 93; ram = 12; storage = 256; android = 14;
+                } else if (isUpperMid) {
+                    cpu = 'Qualcomm Snapdragon 7s / 685 أو Dimensity';
+                    family = 'snapdragon'; cpuScore = 76; ram = 8; storage = 256; android = 14;
+                } else if (isBudget) {
+                    cpu = 'MediaTek Helio G25 / G35 / G85';
+                    family = 'mediatek'; cpuScore = 42; ram = 4; storage: 64; android: 12;
+                } else {
+                    cpu = 'Qualcomm Snapdragon 680 / MediaTek Helio';
+                    family = 'snapdragon'; cpuScore = 65; ram = 6; storage: 128; android: 13;
+                }
+            } else if (/infinix|tecno|itel/.test(lower)) {
+                if (isUltraOrFlagship) {
+                    cpu = 'MediaTek Dimensity 8200 Ultimate (4nm)';
+                    family = 'mediatek'; cpuScore = 90; ram = 12; storage: 256; android = 14;
+                } else if (isUpperMid) {
+                    cpu = 'MediaTek Helio G99 / Dimensity 6080';
+                    family = 'mediatek'; cpuScore = 70; ram = 8; storage: 256; android: 14;
+                } else {
+                    cpu = 'MediaTek Helio G85 / Unisoc';
+                    family = 'mediatek'; cpuScore = 50; ram = 4; storage: 128; android: 13;
+                }
+            } else if (/oppo|realme|oneplus/.test(lower)) {
+                if (isUltraOrFlagship) {
+                    cpu = 'Qualcomm Snapdragon 8 Gen Series';
+                    family = 'snapdragon'; cpuScore = 94; ram = 12; storage: 256; android: 14;
+                } else if (isUpperMid) {
+                    cpu = 'Qualcomm Snapdragon 7s / Dimensity 7050';
+                    family = 'snapdragon'; cpuScore = 78; ram = 8; storage: 256; android: 14;
+                } else {
+                    cpu = 'Qualcomm Snapdragon 680 / MediaTek Helio G88';
+                    family = 'snapdragon'; cpuScore = 60; ram = 6; storage: 128; android: 13;
+                }
+            } else if (/huawei|honor/.test(lower)) {
+                cpu = isUpperMid ? 'Qualcomm Snapdragon 778G / Kirin' : 'Qualcomm Snapdragon 680 / Kirin';
+                family = 'snapdragon'; cpuScore = isUpperMid ? 78 : 62; ram = 8; storage = 128; android = 13;
+            } else if (/iphone|apple/.test(lower)) {
+                cpu = 'Apple A-Series Bionic Chip';
+                family = 'apple'; cpuScore = 94; ram = 6; storage: 128; android = 14;
+            } else if (isUltraOrFlagship) {
+                cpu = 'Qualcomm Snapdragon 8 Series (Flagship)';
+                family = 'snapdragon'; cpuScore = 92; ram = 12; storage: 256; android = 14;
+            } else if (isBudget) {
+                cpu = 'MediaTek Helio / Unisoc (اقتصادي)';
+                family = 'mediatek'; cpuScore = 44; ram = 4; storage: 64; android: 12;
+            }
+
+            return { name: q, cpu, family, cpuScore, ram, storage, android };
+        }
+
+        function filterPhoneSuggestions(query) {
+            const q = query.trim().toLowerCase();
+            if (!q) return [];
+            return phoneDatabase.filter(p =>
+                p.name.toLowerCase().includes(q) || p.cpu.toLowerCase().includes(q)
+            ).slice(0, 7);
+        }
+
+        function renderSuggestionsList(containerId, matches, onSelectFnName) {
+            const box = document.getElementById(containerId);
+            if (!matches.length) {
+                box.classList.add('hidden');
+                box.innerHTML = '';
+                return;
+            }
+            box.classList.remove('hidden');
+            box.innerHTML = matches.map(p => `
+                <button type="button" onclick="${onSelectFnName}('${p.name.replace(/'/g, "\\'")}')"
+                        class="w-full text-right px-4 py-3 hover:bg-white/[0.08] flex items-center justify-between gap-2 transition-colors">
+                    <div>
+                        <div class="text-xs sm:text-sm font-black text-white" dir="ltr">${p.name}</div>
+                        <div class="text-[11px] text-slate-400" dir="ltr">${p.cpu}</div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-lg bg-white/10 accent-text text-[11px] font-extrabold whitespace-nowrap">
+                        ${p.ram}GB • ${p.storage}GB
+                    </span>
+                </button>
+            `).join('');
+        }
+
+        function handleHeroPhoneSearch(val) {
+            renderSuggestionsList('heroPhoneSuggestions', filterPhoneSuggestions(val), 'selectHeroPhone');
+        }
+
+        function selectHeroPhone(phoneName) {
+            document.getElementById('heroPhoneSearchInput').value = phoneName;
+            document.getElementById('heroPhoneSuggestions').classList.add('hidden');
+            launchQuickPhoneCheck();
+        }
+
+        function launchQuickPhoneCheck() {
+            const val = document.getElementById('heroPhoneSearchInput').value.trim();
+            openGameDetails('watch-dogs-android', 'compat', false);
+            if (val) {
+                document.getElementById('smartPhoneSearchInput').value = val;
+                searchAndAnalyzePhone();
+            }
+        }
+
+        function handleModalPhoneSearch(val) {
+            renderSuggestionsList('modalPhoneSuggestions', filterPhoneSuggestions(val), 'selectModalPhone');
+        }
+
+        function selectModalPhone(phoneName) {
+            document.getElementById('smartPhoneSearchInput').value = phoneName;
+            document.getElementById('modalPhoneSuggestions').classList.add('hidden');
+            searchAndAnalyzePhone();
+        }
+
+        function searchAndAnalyzePhone() {
+            const input = document.getElementById('smartPhoneSearchInput').value.trim();
+            document.getElementById('modalPhoneSuggestions').classList.add('hidden');
+            if (!input) {
+                showToast('اكتب اسم هاتفك أولاً للبحث عنه');
+                return;
+            }
+            const profile = inferSpecsFromUnknownPhone(input);
+            applyPhoneProfileAndEvaluate(profile);
+        }
+
+        // كشف مواصفات جهاز الزائر الحالي تلقائياً عبر المتصفح و WebGL
+        function detectCurrentDevice() {
+            const ua = navigator.userAgent || '';
+            let detectedName = 'جهازك الحالي';
+            let androidVer = 13;
+
+            const androidMatch = ua.match(/Android\s+([0-9]+)/i);
+            if (androidMatch) {
+                androidVer = Math.min(15, Math.max(8, parseInt(androidMatch[1], 10)));
+                const modelMatch = ua.match(/Android\s+[0-9.]+;\s*([^;)]+)/i);
+                if (modelMatch && modelMatch[1]) {
+                    detectedName = modelMatch[1].replace(/Build\/.*/i, '').trim();
+                } else {
+                    detectedName = `هاتف Android ${androidVer}`;
+                }
+            } else if (/iPhone|iPad/i.test(ua)) {
+                detectedName = 'Apple iPhone / iPad';
+            } else if (/Windows|Macintosh|Linux/i.test(ua)) {
+                detectedName = 'جهاز كمبيوتر (PC / Desktop)';
+            }
+
+            // محاولة قراءة كرت الشاشة / المعالج عبر WebGL
+            let gpuRenderer = '';
+            try {
+                const canvas = document.createElement('canvas');
+                const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+                if (gl) {
+                    const ext = gl.getExtension('WEBGL_debug_renderer_info');
+                    if (ext) {
+                        gpuRenderer = gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || '';
+                    }
+                }
+            } catch (e) {}
+
+            let cpuName = 'Octa-Core Processor';
+            let family = 'snapdragon';
+            let cpuScore = 72;
+
+            if (/adreno/i.test(gpuRenderer)) {
+                cpuName = `Qualcomm Snapdragon (${gpuRenderer.replace(/Adreno \(TM\)\s*/i, 'Adreno ')})`;
+                family = 'snapdragon';
+                cpuScore = /7[0-9]{2}|8[0-9]{2}/.test(gpuRenderer) ? 90 : 75;
+            } else if (/mali/i.test(gpuRenderer)) {
+                cpuName = `MediaTek / Exynos (${gpuRenderer})`;
+                family = 'mediatek';
+                cpuScore = /g7[0-9]|g61[0-9]|g71[0-9]|g72[0-9]/i.test(gpuRenderer) ? 84 : 66;
+            } else if (/apple/i.test(gpuRenderer)) {
+                cpuName = 'Apple Silicon / Bionic GPU';
+                family = 'apple';
+                cpuScore = 94;
+            } else if (/nvidia|radeon|intel|geforce|rtx|gtx/i.test(gpuRenderer)) {
+                cpuName = `PC GPU (${gpuRenderer.slice(0, 32)})`;
+                family = 'snapdragon';
+                cpuScore = 98;
+            }
+
+            // قراءة الرام التقريبية من المتصفح
+            const navRam = navigator.deviceMemory ? Math.max(2, Math.round(navigator.deviceMemory)) : 6;
+            const storageEst = 128;
+
+            // إذا تطابق اسم الموديل مع قاعدة البيانات ندمجه ليعطي أدق نتيجة
+            const fromDb = phoneDatabase.find(p => detectedName.toLowerCase().includes(p.name.toLowerCase()));
+            const finalProfile = fromDb ? {
+                ...fromDb,
+                name: `${fromDb.name} (تم الكشف تلقائياً)`,
+                ram: Math.max(fromDb.ram, navRam),
+                android: androidVer
+            } : {
+                name: detectedName,
+                cpu: cpuName,
+                family,
+                cpuScore,
+                ram: navRam,
+                storage: storageEst,
+                android: androidVer
+            };
+
+            document.getElementById('smartPhoneSearchInput').value = finalProfile.name;
+            applyPhoneProfileAndEvaluate(finalProfile);
+            showToast('تم قراءة مواصفات جهازك تلقائياً! ⚡');
+        }
+
+        function applyPhoneProfileAndEvaluate(profile) {
+            currentAnalyzedPhone = profile;
+
+            const card = document.getElementById('detectedPhoneCard');
+            card.classList.remove('hidden');
+
+            document.getElementById('detectedModelTitle').textContent = profile.name;
+            document.getElementById('detectedCpuText').textContent = profile.cpu;
+
+            // ضبط القوائم المنسدلة للقيم المكتشفة
+            setClosestSelectValue('overrideRamSelect', profile.ram);
+            setClosestSelectValue('overrideStorageSelect', profile.storage);
+            setClosestSelectValue('overrideAndroidSelect', profile.android);
+
+            recalculateCurrentPhone();
+        }
+
+        function setClosestSelectValue(selectId, targetVal) {
+            const sel = document.getElementById(selectId);
+            if (!sel) return;
+            let bestVal = sel.options[0].value;
+            let minDiff = Infinity;
+            for (const opt of sel.options) {
+                const diff = Math.abs(parseFloat(opt.value) - parseFloat(targetVal));
+                if (diff < minDiff) {
+                    minDiff = diff;
+                    bestVal = opt.value;
+                }
+            }
+            sel.value = bestVal;
+        }
+
+        function recalculateCurrentPhone() {
+            if (!currentAnalyzedPhone) return;
+
+            const ram = parseFloat(document.getElementById('overrideRamSelect').value);
+            const storage = parseFloat(document.getElementById('overrideStorageSelect').value);
+            const androidVer = parseInt(document.getElementById('overrideAndroidSelect').value, 10);
+
+            document.getElementById('detectedRamText').textContent = `${ram} GB RAM`;
+            document.getElementById('detectedStorageText').textContent = `${storage} GB سطوكاج`;
+            document.getElementById('detectedAndroidText').textContent = `Android ${androidVer}`;
+
+            // تقييم قوة الهاتف الإجمالية
+            let phonePower = currentAnalyzedPhone.cpuScore;
+            if (ram >= 8) phonePower = Math.min(100, phonePower + 5);
+            if (ram <= 3) phonePower = Math.max(20, phonePower - 18);
+
+            const powerBadge = document.getElementById('detectedPowerBadge');
+            powerBadge.className = 'px-3.5 py-1.5 rounded-xl text-xs font-black border';
+            if (phonePower >= 82) {
+                powerBadge.classList.add('bg-emerald-500/20', 'border-emerald-400/40', 'text-emerald-300');
+                powerBadge.textContent = `🔥 هاتف قوي جداً (${phonePower}/100)`;
+            } else if (phonePower >= 62) {
+                powerBadge.classList.add('bg-cyan-500/20', 'border-cyan-400/40', 'text-cyan-300');
+                powerBadge.textContent = `⚡ هاتف متوسط قوي (${phonePower}/100)`;
+            } else {
+                powerBadge.classList.add('bg-amber-500/20', 'border-amber-400/40', 'text-amber-300');
+                powerBadge.textContent = `⚠️ هاتف اقتصادي (${phonePower}/100)`;
+            }
+
+            // تقييم توافق الهاتف مع اللعبة المختارة
+            const game = gamesList.find(g => g.id === activeGameId) || gamesList[0];
+            const reasons = [];
+            let compatScore = phonePower;
+
+            if (ram < game.requirements.minRam) {
+                compatScore -= 35;
+                reasons.push(`الرام (${ram} GB) أقل من الحد الأدنى للعبة (${game.requirements.minRam} GB) وقد يحدث خروج مفاجئ.`);
+            } else if (ram < game.requirements.recRam) {
+                reasons.push(`الرام (${ram} GB) كافية لتشغيل اللعبة على إعدادات متوسطة.`);
+            } else {
+                reasons.push(`الرام (${ram} GB) ممتازة وتتفوق على متطلبات اللعبة.`);
+            }
+
+            if (storage < 64 && game.requirements.storageGb >= 3) {
+                compatScore -= 10;
+                reasons.push(`تأكد من توفر ${game.requirements.storageGb} GB مساحة فارغة في السطوكاج (${storage} GB).`);
+            } else {
+                reasons.push(`سعة السطوكاج (${storage} GB) كافية جداً لتثبيت اللعبة وملفاتها (${game.requirements.storageGb} GB).`);
+            }
+
+            if (androidVer < game.requirements.minAndroid) {
+                compatScore -= 25;
+                reasons.push(`إصدار الأندرويد (${androidVer}) أقدم من المطلوب (Android ${game.requirements.minAndroid}+).`);
+            } else {
+                reasons.push(`نظام Android ${androidVer} متوافق تماماً مع اللعبة.`);
+            }
+
+            if (currentAnalyzedPhone.family === 'snapdragon') {
+                reasons.push(`معالج ${currentAnalyzedPhone.cpu} مدعوم بقوة ويمنح أفضل استقرار للإطارات.`);
+            } else {
+                reasons.push(`المعالج المكتشف: ${currentAnalyzedPhone.cpu}.`);
+            }
+
+            const resultBox = document.getElementById('compatResultBox');
+            resultBox.classList.remove('hidden', 'bg-emerald-500/10', 'border-emerald-500/40', 'bg-amber-500/10', 'border-amber-500/40', 'bg-rose-500/10', 'border-rose-500/40');
+
+            let verdictTitle = '';
+            let verdictColor = '';
+            if (compatScore >= 72 && ram >= game.requirements.minRam) {
+                resultBox.classList.add('bg-emerald-500/10', 'border-emerald-500/40');
+                verdictTitle = `✅ مدعومة! اللعبة ستعمل على ${currentAnalyzedPhone.name} بنجاح`;
+                verdictColor = 'text-emerald-300';
+            } else if (compatScore >= 50) {
+                resultBox.classList.add('bg-amber-500/10', 'border-amber-500/40');
+                verdictTitle = `⚠️ مدعومة على إعدادات منخفضة على ${currentAnalyzedPhone.name}`;
+                verdictColor = 'text-amber-300';
+            } else {
+                resultBox.classList.add('bg-rose-500/10', 'border-rose-500/40');
+                verdictTitle = `❌ غير مدعومة بسلاسة — ${currentAnalyzedPhone.name} ضعيف لهذه اللعبة`;
+                verdictColor = 'text-rose-300';
+            }
+
+            resultBox.innerHTML = `
+                <div class="text-sm sm:text-base font-black ${verdictColor}">${verdictTitle}</div>
+                <ul class="list-disc list-inside text-xs sm:text-sm text-slate-200 space-y-1">
+                    ${reasons.map(r => `<li>${r}</li>`).join('')}
+                </ul>
+                <div class="pt-2 flex flex-wrap gap-2">
+                    ${game.apkUrl ? `<a href="${game.apkUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs">📲 تحميل APK للأندرويد</a>` : ''}
+                    ${game.fileUrl ? `<a href="${game.fileUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl accent-bg text-slate-950 font-black text-xs">⬇️ تحميل ملف اللعبة</a>` : ''}
+                </div>
+            `;
+        }
+
+        function openGameDetails(gameId, defaultTab = 'specs', autoDetect = false) {
+            const game = gamesList.find(g => g.id === gameId) || gamesList[0];
+            activeGameId = game.id;
+
+            document.getElementById('modalGameTitle').textContent = game.title;
+            document.getElementById('compatGameName').textContent = game.title;
+
+            document.getElementById('specSnapdragon').textContent = game.requirements.snapdragonStatus;
+            document.getElementById('specOtherCpu').textContent = game.requirements.otherCpuStatus;
+            document.getElementById('specRam').textContent = `${game.requirements.minRam} GB كحد أدنى / ${game.requirements.recRam} GB موصى به`;
+            document.getElementById('specStorageAndroid').textContent = `${game.requirements.storageGb} GB مساحة فارغة • Android ${game.requirements.minAndroid}.0+`;
+            document.getElementById('specGpuNote').textContent = `💡 ملاحظة الأداء: ${game.requirements.gpuNote}`;
+
+            const dlContainer = document.getElementById('modalDownloadButtons');
+            dlContainer.innerHTML = `
+                ${game.apkUrl ? `
+                <a href="${game.apkUrl}" target="_blank" rel="noopener noreferrer"
+                   onclick="showToast('بدأ التوجيه لتحميل APK...')"
+                   class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-extrabold text-xs sm:text-sm shadow-lg">
+                    <span>📲 تحميل APK للأندرويد</span>
+                </a>` : ''}
+                ${game.fileUrl ? `
+                <a href="${game.fileUrl}" target="_blank" rel="noopener noreferrer"
+                   onclick="showToast('بدأ التوجيه لتحميل ملف اللعبة...')"
+                   class="flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl accent-bg text-slate-950 font-black text-xs sm:text-sm shadow-lg">
+                    <span>⬇️ تحميل ملف اللعبة</span>
+                </a>` : ''}
+            `;
+
+            if (autoDetect) {
+                detectCurrentDevice();
+            } else if (currentAnalyzedPhone) {
+                recalculateCurrentPhone();
+            } else {
+                document.getElementById('detectedPhoneCard').classList.add('hidden');
+                document.getElementById('compatResultBox').classList.add('hidden');
+            }
+
+            renderGameReviews(game);
+            switchModalTab(defaultTab);
+
+            const modal = document.getElementById('gameModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeGameModal() {
+            const modal = document.getElementById('gameModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function switchModalTab(tabName) {
+            const tabs = ['specs', 'compat', 'reviews'];
+            tabs.forEach(t => {
+                const panel = document.getElementById(`modalTab${t.charAt(0).toUpperCase() + t.slice(1)}`);
+                const btn = document.getElementById(`tabBtn${t.charAt(0).toUpperCase() + t.slice(1)}`);
+                if (t === tabName) {
+                    panel.classList.remove('hidden');
+                    btn.classList.add('border-cyan-400', 'accent-text');
+                    btn.classList.remove('border-transparent', 'text-slate-400');
+                } else {
+                    panel.classList.add('hidden');
+                    btn.classList.remove('border-cyan-400', 'accent-text');
+                    btn.classList.add('border-transparent', 'text-slate-400');
+                }
+            });
+        }
+
+        // =========================================================================
+        // 5. نظام التقييمات والتعليقات (للموقع ولكل لعبة)
+        // =========================================================================
+        function setSiteStar(star) {
+            selectedSiteStar = star;
+            const labels = { 1: '1 / 5 ضعيف', 2: '2 / 5 مقبول', 3: '3 / 5 جيد', 4: '4 / 5 جيد جداً', 5: '5 / 5 أسطوري' };
+            document.getElementById('siteStarLabel').textContent = labels[star];
+            document.querySelectorAll('.site-star-btn').forEach(btn => {
+                const val = parseInt(btn.getAttribute('data-star'), 10);
+                btn.classList.toggle('text-amber-400', val <= star);
+                btn.classList.toggle('text-slate-600', val > star);
+            });
+        }
+
+        function renderSiteReviews() {
+            const list = document.getElementById('siteReviewsList');
+            const avg = (siteReviews.reduce((s, r) => s + r.stars, 0) / siteReviews.length).toFixed(1);
+            document.getElementById('siteRatingNumber').textContent = avg;
+            document.getElementById('heroRatingStat').textContent = `${avg} ★`;
+            document.getElementById('siteReviewCount').textContent = siteReviews.length;
+
+            list.innerHTML = siteReviews.map(rev => `
+                <div class="p-4 sm:p-5 rounded-2xl bg-black/45 border border-white/10 space-y-2">
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-xl accent-bg flex items-center justify-center font-gaming font-black text-sm text-slate-950">
+                                ${rev.name.charAt(0).toUpperCase()}
+                            </div>
+                            <span class="font-extrabold text-sm text-white">${rev.name}</span>
+                        </div>
+                        <span class="text-amber-400 text-sm tracking-wider">${'★'.repeat(rev.stars)}${'☆'.repeat(5 - rev.stars)}</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${rev.text}</p>
+                </div>
+            `).join('');
+        }
+
+        function submitSiteReview(e) {
+            e.preventDefault();
+            const name = document.getElementById('siteReviewerName').value.trim();
+            const text = document.getElementById('siteReviewComment').value.trim();
+            if (!name || !text) return;
+
+            siteReviews.unshift({ name, stars: selectedSiteStar, text });
+            try {
+                localStorage.setItem('omar_gaming_site_reviews', JSON.stringify(siteReviews));
+            } catch (err) {}
+
+            document.getElementById('siteReviewerName').value = '';
+            document.getElementById('siteReviewComment').value = '';
+            renderSiteReviews();
+            showToast('شكراً لك! تم نشر تقييمك وتعليقك بنجاح ⭐');
+        }
+
+        function setGameStar(star) {
+            selectedGameStar = star;
+            document.querySelectorAll('.game-star-btn').forEach(btn => {
+                const val = parseInt(btn.getAttribute('data-gstar'), 10);
+                btn.classList.toggle('text-amber-400', val <= star);
+                btn.classList.toggle('text-slate-600', val > star);
+            });
+        }
+
+        function renderGameReviews(game) {
+            const container = document.getElementById('gameReviewsList');
+            if (!game.reviews || game.reviews.length === 0) {
+                container.innerHTML = '<p class="text-xs text-slate-400 text-center py-4">كن أول من يقيّم هذه اللعبة!</p>';
+                return;
+            }
+            container.innerHTML = game.reviews.map(r => `
+                <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/10 space-y-1.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <div>
+                            <span class="text-xs sm:text-sm font-extrabold text-white">${r.name}</span>
+                            ${r.device ? `<span class="mr-2 px-2 py-0.5 rounded-md bg-white/10 accent-text text-[11px] font-bold">${r.device}</span>` : ''}
+                        </div>
+                        <span class="text-amber-400 text-xs">${'★'.repeat(r.stars)}</span>
+                    </div>
+                    <p class="text-xs text-slate-300">${r.text}</p>
+                </div>
+            `).join('');
+        }
+
+        function submitGameReview(e) {
+            e.preventDefault();
+            const game = gamesList.find(g => g.id === activeGameId) || gamesList[0];
+            const name = document.getElementById('gameReviewerName').value.trim();
+            const device = document.getElementById('gameReviewerDevice').value.trim();
+            const text = document.getElementById('gameReviewText').value.trim();
+            if (!name || !text) return;
+
+            game.reviews.unshift({ name, device, stars: selectedGameStar, text });
+            document.getElementById('gameReviewerName').value = '';
+            document.getElementById('gameReviewerDevice').value = '';
+            document.getElementById('gameReviewText').value = '';
+            renderGameReviews(game);
+            renderGames(document.getElementById('searchInput').value);
+            showToast('تم إضافة تقييمك وتجربتك للعبة! 🎮');
+        }
+
+        // =========================================================================
+        // 6. أدوات مساعدة (نسخ الرابط + الإشعارات)
+        // =========================================================================
         function copyGameLink(url) {
             try {
                 const tempInput = document.createElement('input');
@@ -341,20 +1551,16 @@
                 document.body.removeChild(tempInput);
                 showToast('تم نسخ رابط التحميل بنجاح!');
             } catch (err) {
-                showToast('تعذر نسخ الرابط، يرجى الضغط على زر التحميل مباشرة');
+                showToast('تعذر نسخ الرابط، اضغط على زر التحميل مباشرة');
             }
         }
 
-        // إظهار إشعار منبثق أنيق
         let toastTimeout;
         function showToast(message) {
             const toast = document.getElementById('toast');
-            const toastMsg = document.getElementById('toastMessage');
-            toastMsg.textContent = message;
-
+            document.getElementById('toastMessage').textContent = message;
             toast.classList.remove('opacity-0', 'translate-y-4');
             toast.classList.add('opacity-100', 'translate-y-0');
-
             clearTimeout(toastTimeout);
             toastTimeout = setTimeout(() => {
                 toast.classList.remove('opacity-100', 'translate-y-0');
@@ -362,9 +1568,10 @@
             }, 3000);
         }
 
-        // تشغيل العرض عند تحميل الصفحة
+        // تشغيل التهيئة عند تحميل الصفحة
         window.addEventListener('DOMContentLoaded', () => {
             renderGames();
+            renderSiteReviews();
         });
     </script>
 </body>
